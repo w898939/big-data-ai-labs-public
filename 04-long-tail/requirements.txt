@@ -1,0 +1,7 @@
+# 实测环境：Python 3.10；训练与推理均使用 CPU。
+torch==2.2.2
+numpy==1.26.4
+scikit-learn==1.7.2
+Pillow==12.3.0
+scikit-image==0.25.2
+joblib==1.5.2

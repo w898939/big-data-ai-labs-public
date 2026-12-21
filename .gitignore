@@ -1,0 +1,17 @@
+*
+!*/
+!*.py
+!*.sh
+!README.md
+!requirements.txt
+!.gitignore
+.venv/
+__pycache__/
+data/
+materials/
+student_package/
+work/
+artifacts*/
+results/
+validation/
+submission/
